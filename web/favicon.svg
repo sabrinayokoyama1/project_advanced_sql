@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-labelledby="title">
+  <title id="title">Gráfico de colunas violeta</title>
+  <rect x="3" y="3" width="58" height="58" rx="15" fill="#201533"/>
+  <rect x="13" y="34" width="10" height="17" rx="2.5" fill="#8759E8"/>
+  <rect x="27" y="25" width="10" height="26" rx="2.5" fill="#AA7BFF"/>
+  <rect x="41" y="14" width="10" height="37" rx="2.5" fill="#D4B5FF"/>
+</svg>

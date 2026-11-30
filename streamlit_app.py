@@ -24,7 +24,7 @@ MUTED = "#B8A9CF"
 
 st.set_page_config(
     page_title="Projeto Indicadores Financeiros",
-    page_icon="💜",
+    page_icon=Path(__file__).parent / "web" / "favicon.svg",
     layout="wide",
     initial_sidebar_state="expanded",
 )
